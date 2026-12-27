@@ -21,5 +21,5 @@ Standard text-to-image tools rely on single-pass generation. Vague user prompts 
 ## Local Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://gaganbk23/pixelguard.git
    cd pixelguard
