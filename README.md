@@ -1,7 +1,6 @@
 # PixelGuard AI — Autonomous Self-Correcting Image Generation & Repair Agent
 
-**Live App:** https://vercel.app  
-**Judge Demo Access Code:** `12345678`
+**Live App:** https://pixelguardai.vercel.app  
 
 ## Problem Statement
 Standard text-to-image tools rely on single-pass generation. Vague user prompts produce generic results, and common AI rendering defects (distorted hands, warped faces, broken proportions) force users into tedious manual trial-and-error regeneration.
