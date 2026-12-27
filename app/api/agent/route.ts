@@ -1,3 +1,4 @@
+export const maxDuration = 60;
 import { run, runGeneration } from '../../../lib/agent/orchestrator';
 import { SERVER_LIMIT_MS, TIMEOUT_MESSAGE } from '../../../lib/deadline';
 import { fail, issue, sha, store, tooMany, user, validImage } from '../../../lib/server/security';
