@@ -1,10 +1,10 @@
 // One deadline per "Generate image" click, shared by the browser and the server.
-export const CLIENT_LIMIT_MS = 30_000;   // the longest a person waits for an image or an error
-export const RENDER_MARGIN_MS = 300;     // the browser stops this early, so the message is on screen by 30 s
-export const SERVER_LIMIT_MS = 27_000;   // the server always answers before the browser gives up
-export const PROMPT_LIMIT_MS = 4_000;    // Gemma
-export const IMAGE_LIMIT_MS = 20_000;    // FLUX
-export const RESPOND_RESERVE_MS = 3_000; // decoding and sending the reply
+export const CLIENT_LIMIT_MS = 60_000;
+export const RENDER_MARGIN_MS = 300;
+export const SERVER_LIMIT_MS = 57_000;
+export const PROMPT_LIMIT_MS = 12_000;
+export const IMAGE_LIMIT_MS = 45_000;
+export const RESPOND_RESERVE_MS = 3_000;
 export const TIMEOUT_MESSAGE = 'Image generation exceeded the 30-second limit. Please try again later.';
 
 export class DeadlineError extends Error {
